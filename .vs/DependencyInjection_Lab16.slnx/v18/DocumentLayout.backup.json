@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|c:\\users\\fatimashahid\\source\\repos\\dependencyinjection_lab16\\dependencyinjection_lab16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|solutionrelative:dependencyinjection_lab16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|c:\\users\\fatimashahid\\source\\repos\\dependencyinjection_lab16\\dependencyinjection_lab16\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|solutionrelative:dependencyinjection_lab16\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|c:\\users\\fatimashahid\\source\\repos\\dependencyinjection_lab16\\dependencyinjection_lab16\\smssender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|solutionrelative:dependencyinjection_lab16\\smssender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|c:\\users\\fatimashahid\\source\\repos\\dependencyinjection_lab16\\dependencyinjection_lab16\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|solutionrelative:dependencyinjection_lab16\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|c:\\users\\fatimashahid\\source\\repos\\dependencyinjection_lab16\\dependencyinjection_lab16\\imessagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0CC2B95-6D60-4A2B-806F-819B2080F05F}|DependencyInjection_Lab16\\DependencyInjection_Lab16.csproj|solutionrelative:dependencyinjection_lab16\\imessagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\MessageService.cs",
+              "RelativeDocumentMoniker": "DependencyInjection_Lab16\\MessageService.cs",
+              "ToolTip": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\MessageService.cs",
+              "RelativeToolTip": "DependencyInjection_Lab16\\MessageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:55:02.591Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmsSender.cs",
+              "DocumentMoniker": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\SmsSender.cs",
+              "RelativeDocumentMoniker": "DependencyInjection_Lab16\\SmsSender.cs",
+              "ToolTip": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\SmsSender.cs",
+              "RelativeToolTip": "DependencyInjection_Lab16\\SmsSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:54:25.881Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\EmailSender.cs",
+              "RelativeDocumentMoniker": "DependencyInjection_Lab16\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\EmailSender.cs",
+              "RelativeToolTip": "DependencyInjection_Lab16\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:52:51.79Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMessageSender.cs",
+              "DocumentMoniker": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\IMessageSender.cs",
+              "RelativeDocumentMoniker": "DependencyInjection_Lab16\\IMessageSender.cs",
+              "ToolTip": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\IMessageSender.cs",
+              "RelativeToolTip": "DependencyInjection_Lab16\\IMessageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:51:40.763Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInjection_Lab16\\Program.cs",
+              "ToolTip": "C:\\Users\\FatimaShahid\\source\\repos\\DependencyInjection_Lab16\\DependencyInjection_Lab16\\Program.cs",
+              "RelativeToolTip": "DependencyInjection_Lab16\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:50:00.166Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
